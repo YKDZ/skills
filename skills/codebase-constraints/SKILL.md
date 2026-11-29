@@ -1,6 +1,7 @@
 ---
 name: codebase-constraints
 description: 代码库约束落地与静态规则设计。决定如何约束开发规范或防范同类错误、编写与审查自定义静态检查规则，或处理规则误报、漏报与高频行内豁免时使用。
+disable-model-invocation: true
 ---
 
 # 代码库约束
