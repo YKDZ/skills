@@ -1,0 +1,3 @@
+interface:
+  display_name: "Codebase Constraints"
+  short_description: "将可判定的开发规范与问题转化为日常自动检查，指导防呆选型与静态规则设计"
