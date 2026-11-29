@@ -1,5 +1,5 @@
 interface:
   display_name: "Codebase Constraints"
-  short_description: "将可判定的开发规范与问题转化为日常自动检查，指导防呆选型与静态规则设计"
+  short_description: "将代码库约束转为日常自动检查，使用 Verule 编写和维护语义规则"
 policy:
   allow_implicit_invocation: false
